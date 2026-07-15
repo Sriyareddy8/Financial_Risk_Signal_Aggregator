@@ -1,0 +1,252 @@
+[
+    {
+        "CustomerID": "C001",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C002",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C003",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C004",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C005",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C006",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C007",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C008",
+        "Alert": "AML Investigation",
+        "Severity": "High"
+    },
+    {
+        "CustomerID": "C009",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C010",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C011",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C012",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C013",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C014",
+        "Alert": "PEP Match",
+        "Severity": "High"
+    },
+    {
+        "CustomerID": "C015",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C016",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C017",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C018",
+        "Alert": "PEP Match",
+        "Severity": "High"
+    },
+    {
+        "CustomerID": "C019",
+        "Alert": "Multiple High Value Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C020",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C021",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C022",
+        "Alert": "Frequent Small Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C023",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C024",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C025",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C026",
+        "Alert": "Large Cross Border Transfer",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C027",
+        "Alert": "Frequent Small Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C028",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C029",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C030",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C031",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C032",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C033",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C034",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C035",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C036",
+        "Alert": "Frequent Small Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C037",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C038",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C039",
+        "Alert": "Frequent Small Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C040",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C041",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C042",
+        "Alert": "New Device Login",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C043",
+        "Alert": "PEP Match",
+        "Severity": "High"
+    },
+    {
+        "CustomerID": "C044",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C045",
+        "Alert": "Dormant Account Activated",
+        "Severity": "Low"
+    },
+    {
+        "CustomerID": "C046",
+        "Alert": "AML Investigation",
+        "Severity": "High"
+    },
+    {
+        "CustomerID": "C047",
+        "Alert": "Multiple High Value Transactions",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C048",
+        "Alert": "Large Cross Border Transfer",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C049",
+        "Alert": "Large Cross Border Transfer",
+        "Severity": "Medium"
+    },
+    {
+        "CustomerID": "C050",
+        "Alert": "Sanctions Watchlist",
+        "Severity": "High"
+    }
+]
